@@ -1,8 +1,8 @@
 class Glance < Formula
   desc "Standalone Git diff review TUI powered by Neovim"
   homepage "https://github.com/polyphilz/glance"
-  url "https://github.com/polyphilz/glance/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "3ee0a63837ab3c75a13f76f2ce7e5195bead6068983f5d1fba517cd80d21c13c"
+  url "https://github.com/polyphilz/glance/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "258a08030e620faa1910b2d29f49898619cd98595ee16cffaf8364a2f4a6e1d1"
   license "MIT"
 
   depends_on "neovim"
